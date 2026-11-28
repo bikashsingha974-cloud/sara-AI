@@ -1,0 +1,111 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:1:1-18:12
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:1:1-18:12
+MERGED from [ai.picovoice:porcupine-android:4.0.2] /home/codespace/.gradle/caches/transforms-4/2bcbda3716d0bed37249b4f44aaa37a9/transformed/porcupine-android-4.0.2/AndroidManifest.xml:2:1-11:12
+MERGED from [ai.picovoice:android-voice-processor:1.0.2] /home/codespace/.gradle/caches/transforms-4/fd7f6b36bea5e8359601d083ed3234f5/transformed/android-voice-processor-1.0.2/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/codespace/.gradle/caches/transforms-4/30b7cd5d25fd10051a2eeb1683686068/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codespace/.gradle/caches/transforms-4/3fbfcf6db4ca0d8a1f83a170d365fd39/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/codespace/.gradle/caches/transforms-4/0b926810b06ab88a7fc1033bdb89a6ef/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:2:5-70
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:2:22-68
+uses-permission#android.permission.INTERNET
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:3:5-66
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:3:22-64
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:4:5-76
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:5:5-87
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:5:22-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:6:22-65
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:7:22-74
+uses-feature#android.hardware.microphone
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:5-88
+	android:required
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:62-86
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:19-61
+application
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:5-17:19
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:5-17:19
+MERGED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codespace/.gradle/caches/transforms-4/3fbfcf6db4ca0d8a1f83a170d365fd39/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codespace/.gradle/caches/transforms-4/3fbfcf6db4ca0d8a1f83a170d365fd39/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:24:18-86
+	android:label
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:50-73
+	android:allowBackup
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:74-100
+	android:theme
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:18-49
+activity#com.sara.ai.MainActivity
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:9-15:20
+	android:exported
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:48-71
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:11:13-14:29
+action#android.intent.action.MAIN
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:12:17-68
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:12:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:13:17-76
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:13:27-74
+service#com.sara.ai.AssistantService
+ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:9-120
+	android:exported
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:51-75
+	android:foregroundServiceType
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:76-118
+	android:name
+		ADDED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:18-50
+uses-sdk
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+MERGED from [ai.picovoice:porcupine-android:4.0.2] /home/codespace/.gradle/caches/transforms-4/2bcbda3716d0bed37249b4f44aaa37a9/transformed/porcupine-android-4.0.2/AndroidManifest.xml:7:5-9:41
+MERGED from [ai.picovoice:porcupine-android:4.0.2] /home/codespace/.gradle/caches/transforms-4/2bcbda3716d0bed37249b4f44aaa37a9/transformed/porcupine-android-4.0.2/AndroidManifest.xml:7:5-9:41
+MERGED from [ai.picovoice:android-voice-processor:1.0.2] /home/codespace/.gradle/caches/transforms-4/fd7f6b36bea5e8359601d083ed3234f5/transformed/android-voice-processor-1.0.2/AndroidManifest.xml:7:5-9:41
+MERGED from [ai.picovoice:android-voice-processor:1.0.2] /home/codespace/.gradle/caches/transforms-4/fd7f6b36bea5e8359601d083ed3234f5/transformed/android-voice-processor-1.0.2/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/codespace/.gradle/caches/transforms-4/30b7cd5d25fd10051a2eeb1683686068/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/codespace/.gradle/caches/transforms-4/30b7cd5d25fd10051a2eeb1683686068/transformed/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codespace/.gradle/caches/transforms-4/3fbfcf6db4ca0d8a1f83a170d365fd39/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/codespace/.gradle/caches/transforms-4/3fbfcf6db4ca0d8a1f83a170d365fd39/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/codespace/.gradle/caches/transforms-4/0b926810b06ab88a7fc1033bdb89a6ef/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0] /home/codespace/.gradle/caches/transforms-4/0b926810b06ab88a7fc1033bdb89a6ef/transformed/annotation-experimental-1.1.0/AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /workspaces/sara-AI/app/src/main/AndroidManifest.xml

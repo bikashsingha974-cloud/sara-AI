@@ -2,16 +2,29 @@ plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
 }
+
 android {
-    namespace 'com.sara.assistant'
+    namespace 'com.sara.ai'
     compileSdk 35
+
     defaultConfig {
-        applicationId 'com.sara.assistant'
+        applicationId 'com.sara.ai'
         minSdk 23
-        targetSdk 28
+        targetSdk 35
         versionCode 1
-        versionName '1.1'
+        versionName "1.0"
     }
 
-    dependencies { implementation 'ai.picovoice:porcupine-android:4.0.2' }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+}
+
+dependencies {
+    implementation 'ai.picovoice:porcupine-android:4.0.2'
 }

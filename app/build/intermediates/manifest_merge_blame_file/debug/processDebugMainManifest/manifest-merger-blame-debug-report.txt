@@ -1,0 +1,77 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sara.ai"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:2:5-70
+11-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:2:22-68
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:3:5-66
+12-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:3:22-64
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:4:5-76
+13-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:4:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+14-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:5:5-87
+14-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:5:22-85
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:6:5-67
+15-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:6:22-65
+16    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+16-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:7:5-76
+16-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:7:22-74
+17
+18    <uses-feature
+18-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:5-88
+19        android:name="android.hardware.microphone"
+19-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:19-61
+20        android:required="false" />
+20-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:8:62-86
+21
+22    <application
+22-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:5-17:19
+23        android:allowBackup="true"
+23-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:74-100
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.6.0] /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/AndroidManifest.xml:24:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:label="SARA AI"
+27-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:50-73
+28        android:theme="@style/AppTheme" >
+28-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:9:18-49
+29        <activity
+29-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:9-15:20
+30            android:name="com.sara.ai.MainActivity"
+30-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:19-47
+31            android:exported="true" >
+31-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:10:48-71
+32            <intent-filter>
+32-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:11:13-14:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:12:17-68
+33-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:12:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:13:17-76
+35-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:13:27-74
+36            </intent-filter>
+37        </activity>
+38
+39        <service
+39-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:9-120
+40            android:name="com.sara.ai.AssistantService"
+40-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:18-50
+41            android:exported="false"
+41-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:51-75
+42            android:foregroundServiceType="microphone" />
+42-->/workspaces/sara-AI/app/src/main/AndroidManifest.xml:16:76-118
+43    </application>
+44
+45</manifest>

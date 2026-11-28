@@ -1,0 +1,10 @@
+com.sara.ai.app-annotation-experimental-1.1.0-0 /home/codespace/.gradle/caches/transforms-4/0b926810b06ab88a7fc1033bdb89a6ef/transformed/annotation-experimental-1.1.0/res
+com.sara.ai.app-porcupine-android-4.0.2-1 /home/codespace/.gradle/caches/transforms-4/2bcbda3716d0bed37249b4f44aaa37a9/transformed/porcupine-android-4.0.2/res
+com.sara.ai.app-core-1.6.0-2 /home/codespace/.gradle/caches/transforms-4/f34915e7ac52ecbe2b770a615372af00/transformed/core-1.6.0/res
+com.sara.ai.app-pngs-3 /workspaces/sara-AI/app/build/generated/res/pngs/debug
+com.sara.ai.app-resValues-4 /workspaces/sara-AI/app/build/generated/res/resValues/debug
+com.sara.ai.app-packageDebugResources-5 /workspaces/sara-AI/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.sara.ai.app-packageDebugResources-6 /workspaces/sara-AI/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.sara.ai.app-debug-7 /workspaces/sara-AI/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.sara.ai.app-debug-8 /workspaces/sara-AI/app/src/debug/res
+com.sara.ai.app-main-9 /workspaces/sara-AI/app/src/main/res
